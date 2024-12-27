@@ -1,1 +1,11 @@
 (See [[unit]].)
+
+"[[Phonological structure]]s much larger than [[segment]]s can also achieve unit status, including syllables, words, familiar phrases, and even longer sequences."
+
+"In additions, ... we can posit semantic units, i.e., established concepts...."
+
+"A symbolic association between a semantic and a phonological structure or unit can also gain unit status. The simplest kind ... is a [[morpheme]]. 
+
+"Basic symbolic units combine ... a large inventory of [[conventional expression]]s (not restricted ... to complex lexical items, cf. 1.2.2)"
+
+"Grammatical patterns are analyzed as [[schema]]tic symbolic units."
