@@ -12,4 +12,4 @@ p.58:
 
 "Grammatical patterns are analyzed as [[schema]]tic symbolic units."
 
-"... [linguistic creativity]] ..."
+"... [[linguistic creativity]] ..."
