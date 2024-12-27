@@ -1,4 +1,4 @@
-"The [[relation]] between a structure in semantic space and one in phonological space, whether this relation constitutes a [[unit]] in the [[grammar]] of a [[language]] or is created in a specific [[usage event]]."
+"The [[relation]] between a structure in [[semantic space]] and one in [[phonological space]], whether this [[relation]] constitutes a [[unit]] in the [[grammar]] of a [[language]] or is created in a specific [[usage event]]."
 
 1.1.1
 
