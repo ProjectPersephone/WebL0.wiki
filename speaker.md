@@ -1,0 +1,1 @@
+"Except in contexts where the speaker/hearer contrast is clearly at issue, I use **speaker** as a general term for somebody who knows a language, normally capable of acting in either capacity." (p.57fn)
