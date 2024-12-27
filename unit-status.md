@@ -12,4 +12,4 @@ p.58:
 
 "Grammatical patterns are analyzed as [[schema]]tic symbolic units."
 
-"... [[linguistic creativity]] ..."
+"When no appropriate unit is available, the task of finding a novel expression to do the jobs requires a kind of [[linguistic creativity]] ..."
