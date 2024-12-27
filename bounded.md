@@ -1,4 +1,4 @@
-A [[region]] is bounded when there is some limit to the set of [[interconnected]] [[entity|entities]] it comprises. determined on the basis of either internal configuration or contrast with its surroundings."
+A [[region]] is bounded when there is some limit to the set of [[interconnected]] [[entity|entities]] it comprises. determined on the basis of either internal [[configuration|configurational]] or contrast with its surroundings."
 
 4.1.2
 5.2
