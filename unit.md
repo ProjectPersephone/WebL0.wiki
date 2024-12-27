@@ -2,6 +2,6 @@
 
 2.1.1
 
-"...it does not demand the [[constructive effort]] required for the creation of novel structures..." (p.37)
+"...it does not demand the [[constructive effort]] required for the creation of [[novel structure]]s..." (p.37)
 
 3.1.1
