@@ -8,7 +8,7 @@ p.58:
 
 "A symbolic association between a semantic and a phonological structure or unit can also gain unit status. The simplest kind ... is a [[morpheme]]. 
 
-"Basic symbolic units combine ... a large inventory of [[conventional expression]]s (not restricted ... to complex lexical items, cf. 1.2.2)"
+"Basic symbolic units combine ... a large inventory of [[conventional]] [[expression]]s (not restricted ... to complex lexical items, cf. 1.2.2)"
 
 "Grammatical patterns are analyzed as [[schema]]tic symbolic units."
 
