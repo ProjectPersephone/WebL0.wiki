@@ -3,3 +3,5 @@
 2.1.4
 10.1.1
 11.2.2
+
+(Cf. [[full sanction]], [[partial sanction]].)
