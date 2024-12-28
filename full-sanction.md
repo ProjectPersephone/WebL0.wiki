@@ -2,4 +2,4 @@
 
 2.1.4.3
 
-(Cf. [[sanction]].)
+(Cf. [[sanction]]. [[partial sanction]].)
