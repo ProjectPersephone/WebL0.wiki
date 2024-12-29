@@ -1,0 +1,1 @@
+"Often there is some conflict between the [[sanctioning structure]] and the [[target structure]], so that for former can be construed as schematic for the latter only with a certain amount of _strain_."
