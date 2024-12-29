@@ -1,4 +1,4 @@
-"....judgement of [[extension]] or [[partial schematicity]] is indicated by a broken-line arrow." (p.69)
+"....judgement of [[extension]] or _partial schematicity_ is indicated by a broken-line arrow." (p.69)
 
 (See [[strain]].)
 
