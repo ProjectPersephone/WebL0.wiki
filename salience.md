@@ -1,0 +1,3 @@
+"[[Grammar]] (like [[lexicon]]) embodies [[conventional]] [[imagery]] .... the relative _salience_ of ... notions ... owing to respective [[symbolization]] ... by differences in [[grammatical structure]].... In an analysis based on relative salience, and on the felicity of [[construing|construal relationship]] a [[situation]] in terms of a particular [[image]], graded judgments such as these are to be expected.__ " (pp.39-40)
+
+1.2.2
